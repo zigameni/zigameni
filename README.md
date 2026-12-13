@@ -1,6 +1,8 @@
 # Hi there, I'm Zigameni 👋
 - 👀 Welcome to my playground.  
-- portfolio-ziga.vercel.app
+- [Portfolio](https://portfolio-ziga.vercel.app)
+- [Linkedin](https://www.linkedin.com/in/gazmend-shehu/)
+
 
 ## 💼 Skills
 ![](https://img.shields.io/badge/Code-Java-informational?style=flat&logo=java&logoColor=white&color=2bbc8a)
